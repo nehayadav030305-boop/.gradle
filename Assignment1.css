@@ -1,0 +1,57 @@
+p {
+    color: rgb(255, 0, 17);
+}
+
+h1,h2,h3 {
+    color: brown;
+    background-color: blanchedalmond;
+}
+
+a {
+    color: black;
+    background-color: chartreuse;
+}
+
+ol {
+    color: rgb(43, 160, 160);
+}
+
+caption {
+    color:none;
+    background-color: blueviolet;
+}
+
+th {
+    color: deeppink;
+    background-color: aqua;
+}
+
+td {
+    color: oklch(48.06% 0.15965 25.546);
+    background-color: rgb(42, 165, 134);
+}
+
+label {
+    color: brown;
+    input {
+    color: crimson;
+    }
+}
+::placeholder {
+    color: blue;
+}
+select {
+   
+    color: blue;
+}
+
+button {
+    color: blue;
+}
+
+p {
+  animation-duration: 3s;
+  animation-name: slide-in;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
